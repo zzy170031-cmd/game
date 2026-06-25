@@ -1,0 +1,64 @@
+﻿# Godot generated files
+.godot/
+.import/
+export.cfg
+export_presets.cfg
+
+# Unity generated files
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+MemoryCaptures/
+Recordings/
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.userprefs
+
+# Temporary Unity Hub project accidentally created inside the project root.
+# Keep it local only; the real Unity project root is D:\codexgame.
+My project/
+
+# Builds and exports
+builds/*
+!builds/.gitkeep
+!builds/*.log
+exports/*
+!exports/.gitkeep
+
+# .NET tool build outputs
+**/bin/
+**/obj/
+!tools/**/*.csproj
+
+# Unity legacy/generated files
+legacy/unity-scaffold/Library/
+legacy/unity-scaffold/Temp/
+legacy/unity-scaffold/Obj/
+legacy/unity-scaffold/Logs/
+legacy/unity-scaffold/UserSettings/
+
+# IDE
+.vs/
+.vscode/
+*.sln
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local generated art working files
+art/generated/tmp/
+Assets/art/generated/tmp/
