@@ -29,7 +29,7 @@ The earlier Godot runtime is no longer the production target and has been moved 
 - GDScript gameplay under `legacy/godot-prototype/scripts/`
 - Godot-only smoke tests under `legacy/godot-prototype/`
 
-These are retained only as migration evidence and can be deleted after the first Unity scene is created and validated.
+These are retained only as migration evidence. The first Unity scene has now been created and validated, so they can be deleted in a cleanup pass when no longer needed for comparison.
 
 ## First Unity Implementation Target
 

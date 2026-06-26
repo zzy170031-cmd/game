@@ -33,4 +33,4 @@ The earlier Godot prototype is deprecated and should only be treated as temporar
 
 - `D:\codexgame\My project` was a temporary Unity Hub template and is ignored by Git.
 - Unity Hub should add/open `D:\codexgame` directly.
-- Godot can be removed after the Unity root opens correctly and the first Unity scene is validated.
+- Godot is no longer required locally after the Unity root and first scene validation. Legacy Godot files remain only as migration evidence until explicitly cleaned.

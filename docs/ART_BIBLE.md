@@ -2,7 +2,9 @@
 
 ## Style Target
 
-Yuan-dynasty northern frontier survival. Cold 2.5D Chinese-Mongol relay-station management, low saturation, clear silhouettes, readable engineering overlays, and strong contrast around furnace heat, ventilation, labor, food, animals, and route danger.
+Yuan-dynasty northern frontier survival. Side-view/cutaway Chinese-Mongol relay-station management, low saturation, clear silhouettes, readable colony-sim systems, and strong contrast around furnace heat, smoke, air, labor, food, animals, and route danger.
+
+The art direction must feel like a frontier work settlement, not a modern industrial base. Engineering readability is expressed through period materials: rammed earth, timber, hemp rope, stone, brick, clay stove flues, ceramic storage, wicker baskets, felt, leather, hand-forged tools, paper scrolls, spear, and lamellar/leather armor.
 
 ## Palette
 
@@ -13,11 +15,28 @@ Yuan-dynasty northern frontier survival. Cold 2.5D Chinese-Mongol relay-station 
 
 ## Camera And Shape Language
 
-- 2.5D top-down/isometric-readable assets.
+- Side-view or cutaway-readable assets first; small prop sprites may use slight three-quarter side perspective.
 - Buildings must read at 25% scale.
 - Primary silhouettes should be simple enough for UI thumbnails.
 - No photorealism, no neon sci-fi, no fantasy magic, no mobile ad exaggeration.
 - Yuan references should feel like northern relay stations, timber/earth construction, mixed Han-Mongol clothing, and working people under snow rather than palace costume drama.
+
+## Historical Asset Constraints
+
+Allowed material language:
+
+- Rammed earth, stone, brick, clay, ceramic jars, wooden troughs, wooden channels, timber beams, hemp rope, wicker baskets, felt, leather, bronze/iron hand tools, paper, inkstone, brush, spear, lamellar/leather armor.
+
+Forbidden anachronisms:
+
+- Modern industrial pipes, elbow pipe fittings, flanges, pressure gauges, valves, electrical lamps, cables, glass screens, boilers, riveted tanks, factory machines, guns, sci-fi devices, western medieval fantasy props.
+
+Period-safe replacements:
+
+- Smoke and ventilation: brick flue shaft, clay stove duct, ceramic chimney cap, smoke hatch.
+- Water and ice: stone trough, wooden sluice, timber-lined channel, ceramic drain section.
+- Heating: clay-and-brick earth furnace, brazier, lantern, heated kang-like bed area.
+- UI frames: carved dark wood, aged bronze corner plates, parchment, rope binding, muted cinnabar seals.
 
 ## AI Asset Policy
 
@@ -37,14 +56,14 @@ Required QA:
 Use case: stylized-concept
 Asset type: Frostline Core game asset
 Primary request: <asset name and gameplay role>
-Scene/backdrop: extreme-cold industrial survival base, no branded elements
-Style/medium: cold 2.5D stylized game art, low saturation, clean silhouette
-Composition/framing: three-quarter top-down view, centered subject, generous padding
-Lighting/mood: cold ambient light, subtle amber heat accent only when relevant
-Color palette: blue-gray ice, graphite metal, sparing amber heat
-Materials/textures: frost, worn steel, insulated pipes, matte machinery
-Constraints: no text, no watermark, no copied franchise symbols, readable at small size
-Avoid: photorealism, mobile ad look, neon sci-fi, fantasy magic, over-detailed clutter
+Scene/backdrop: Yuan-dynasty northern frontier cutaway colony, no branded elements
+Style/medium: side-view hand-painted 2D game art, low saturation, clean silhouette
+Composition/framing: centered subject, generous padding, readable at small gameplay scale
+Lighting/mood: cold ambient light, subtle amber furnace/lantern accent only when relevant
+Color palette: snow blue-gray, ink-dark rock, dark timber, rammed earth, muted cinnabar, aged bronze
+Materials/textures: rammed earth, timber, clay, brick, stone, ceramic, wicker, felt, leather, hemp rope, hand-forged iron
+Constraints: no text, no watermark, no copied franchise symbols, historically plausible Yuan frontier materials
+Avoid: modern industrial pipes, gauges, valves, electrical items, glass screens, boilers, tanks, factory machines, guns, sci-fi, western fantasy, photorealism, mobile ad look, over-detailed clutter
 
 ## Initial Asset List
 

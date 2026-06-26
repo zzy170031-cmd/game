@@ -18,7 +18,7 @@ For v1, an asset is production-usable if it is readable, consistent, technically
 
 - Camera: side-view/cutaway or 2.5D-readable tile view, not a top-down strategy board.
 - Palette: cold blue-gray snow, dark timber, rammed earth, leather/felt, amber furnace heat, muted cinnabar danger.
-- Shape: readable Yuan frontier silhouettes: earth furnace, flues, timber beams, clay smoke ducts, ladders, doors, storage jars, carts, bundled tools.
+- Shape: readable Yuan frontier silhouettes: earth furnace, brick flue shafts, ceramic smoke ducts, timber beams, ladders, doors, storage jars, carts, bundled tools, wicker baskets, stone troughs, wooden sluices.
 - Characters: compact but human, with fur-trimmed robes, felt hats, boots, belts, tools, and clear work poses.
 - UI: quiet colony-management interface, not a mobile ad dashboard.
 
@@ -47,7 +47,7 @@ Facilities:
 - `facility_kitchen`
 - `facility_workshop`
 - `facility_dormitory_bed`
-- `facility_water_channel`
+- `facility_water_channel` as a stone trough, wooden sluice, or ceramic drain, never as a modern pipe.
 - `facility_storage_jar`
 - `facility_latrine`
 
@@ -99,6 +99,7 @@ Concept boards:
 An asset passes only if:
 
 - it uses the locked Yuan frontier palette;
+- it follows `docs/HISTORICAL_ASSET_RULES.md`;
 - it is readable at gameplay scale;
 - it has no text unless explicitly listed;
 - it does not resemble a reference game's protected expression;

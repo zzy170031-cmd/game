@@ -25,7 +25,6 @@ My project/
 # Builds and exports
 builds/*
 !builds/.gitkeep
-!builds/*.log
 exports/*
 !exports/.gitkeep
 
@@ -33,6 +32,11 @@ exports/*
 **/bin/
 **/obj/
 !tools/**/*.csproj
+
+# Python tooling cache
+__pycache__/
+**/__pycache__/
+*.pyc
 
 # Unity legacy/generated files
 legacy/unity-scaffold/Library/

@@ -4,13 +4,13 @@ Use this file to record every meaningful implementation, verification, and revie
 
 ## Current Status
 
-- Active engine: Godot 4.7 stable.
-- Unity 6000.5.0f1 is installed but archived as legacy because local validation is blocked by Unity license activation.
-- Godot project imports successfully in headless mode.
-- Existing Godot smoke test completes the legacy blizzard survival loop.
-- Active design target has changed to a Yuan frontier tile-based colony sim.
-- First grid simulation smoke coverage now verifies dig/build/haul, professions, research unlock, furnace upgrade/refuel, smoke ventilation, population capacity, and required runtime asset loading.
-- Current visible main page is a Chinese Yuan frontier cutaway colony view using hand-painted runtime sprites, period-appropriate props, and a side-view room dressing layer.
+- Active engine: Unity 6.5 `6000.5.1f1`.
+- Unity Personal license is active and the project root is `D:\codexgame`.
+- Active scene: `Assets/UnityProject/Scenes/FrostlinePlayable.unity`.
+- The earlier Godot prototype is legacy evidence only and is not the production runtime.
+- Active design target is a Yuan frontier tile-based colony sim inspired by engineering colony sandboxes.
+- Current Unity playable slice verifies Chinese-only UI, side-view grid digging/building, professions, heat/smoke/air pressure, population/resource counters, and hidden tile events.
+- Current visible main page uses hand-painted Yuan frontier runtime sprites, period-appropriate props, and a side-view room dressing layer.
 
 ## Entry Template
 
@@ -40,6 +40,18 @@ Use this file to record every meaningful implementation, verification, and revie
 - [ ] Breathable-air or smoke danger can affect workers.
 - [ ] Failure explanation UI identifies the main collapse chain.
 - [x] Art assets pass Art QA.
+
+### 2026-06-25 22:40 - Unity playable art pass and historical asset guardrails
+
+- Owner: Codex
+- Gate: G1
+- Changed: Added the Unity `FrostlinePlayable` scene, runtime IMGUI playable slice, editor bootstrap, Yuan frontier runtime sprite sheets, split active assets, Chinese-only playable HUD, historical asset rules, rewritten art prompt template, and current runtime asset board.
+- Verification: Unity batchmode compile/import passed; command-line scene bootstrap opened `Assets/UnityProject/Scenes/FrostlinePlayable.unity`; visible Unity editor entered Play mode; `Logs/Editor.log` showed `Frostline playable scene entered play mode`; keyword scan found modern terms only in explicit forbidden-rule lines.
+- Result: conditional
+- Evidence: `Assets/UnityProject/Scripts/Runtime/FrostlinePlayableSlice.cs`, `Assets/UnityProject/Scenes/FrostlinePlayable.unity`, `art/concepts/yuan_runtime_asset_board.png`, `art/concepts/yuan_playable_visual_target.png`, `art/generated/historical_runtime_assets_preview.png`, `docs/HISTORICAL_ASSET_RULES.md`, `Assets/ASSET_MANIFEST.md`.
+- Risks: Current running page is still an IMGUI playable slice; the next visual quality gate should move rendering to SpriteRenderer/Canvas or UI Toolkit for smoother motion, stronger scaling, and less editor-like layout.
+- Temporary artifacts: local screenshots/logs under `builds/` are ignored.
+- Next gate: convert the playable page from IMGUI prototype to production-style Unity scene rendering and build a Windows development executable.
 
 ### 2026-06-25 16:32 - Unity editor installed
 
